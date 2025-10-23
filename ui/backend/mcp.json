@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "calculator": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/calculator_server.py"
+      ],
+      "enabled": false
+    },
+    "weather": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/weather/weather_server.py"
+      ],
+      "enabled": false
+    },
+    "calendar": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/calendar/calendar_server.py"
+      ],
+      "enabled": false
+    },
+    "my_custom_server": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/custom/password-generator.py"
+      ],
+      "enabled": true
+    },
+    "my_strands_agent": {
+      "command": "python3",
+      "args": [
+        "mcp_servers/strands/strands_agent.py"
+      ],
+      "enabled": false
+    }
+  }
+}

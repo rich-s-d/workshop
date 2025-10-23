@@ -1,0 +1,506 @@
+[
+  {
+    "id": 7,
+    "title": "Sprint Planning",
+    "start_datetime": "2025-07-15T09:30:00",
+    "end_datetime": "2025-07-15T11:30:00",
+    "description": "Plan upcoming sprint tasks and priorities",
+    "created_at": "2025-07-13T10:30:00"
+  },
+  {
+    "id": 8,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-15T12:00:00",
+    "end_datetime": "2025-07-15T13:00:00",
+    "description": "Team lunch",
+    "created_at": "2025-07-13T10:35:00"
+  },
+  {
+    "id": 9,
+    "title": "Budget Review",
+    "start_datetime": "2025-07-15T14:00:00",
+    "end_datetime": "2025-07-15T15:00:00",
+    "description": "Review project expenses against budget",
+    "created_at": "2025-07-13T10:40:00"
+  },
+  {
+    "id": 10,
+    "title": "Project Documentation",
+    "start_datetime": "2025-07-15T15:30:00",
+    "end_datetime": "2025-07-15T17:00:00",
+    "description": "Update project documentation",
+    "created_at": "2025-07-13T10:45:00"
+  },
+  {
+    "id": 11,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-16T08:30:00",
+    "end_datetime": "2025-07-16T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T10:50:00"
+  },
+  {
+    "id": 12,
+    "title": "Vendor Meeting",
+    "start_datetime": "2025-07-16T10:00:00",
+    "end_datetime": "2025-07-16T11:00:00",
+    "description": "Review vendor deliverables and timeline",
+    "created_at": "2025-07-13T10:55:00"
+  },
+  {
+    "id": 13,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-16T12:00:00",
+    "end_datetime": "2025-07-16T13:00:00",
+    "description": "Lunch break",
+    "created_at": "2025-07-13T11:00:00"
+  },
+  {
+    "id": 14,
+    "title": "Stakeholder Review",
+    "start_datetime": "2025-07-16T14:00:00",
+    "end_datetime": "2025-07-16T15:30:00",
+    "description": "Present project status to key stakeholders",
+    "created_at": "2025-07-13T11:05:00"
+  },
+  {
+    "id": 15,
+    "title": "Resource Planning",
+    "start_datetime": "2025-07-16T16:00:00",
+    "end_datetime": "2025-07-16T17:00:00",
+    "description": "Assess current resource allocation",
+    "created_at": "2025-07-13T11:10:00"
+  },
+  {
+    "id": 16,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-17T08:30:00",
+    "end_datetime": "2025-07-17T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T11:15:00"
+  },
+  {
+    "id": 17,
+    "title": "Client Call",
+    "start_datetime": "2025-07-17T09:30:00",
+    "end_datetime": "2025-07-17T10:30:00",
+    "description": "Discuss client requirements and feedback",
+    "created_at": "2025-07-13T11:20:00"
+  },
+  {
+    "id": 18,
+    "title": "1:1 with Team Member",
+    "start_datetime": "2025-07-17T11:00:00",
+    "end_datetime": "2025-07-17T11:30:00",
+    "description": "Discuss current projects and challenges",
+    "created_at": "2025-07-13T11:25:00"
+  },
+  {
+    "id": 19,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-17T12:00:00",
+    "end_datetime": "2025-07-17T13:00:00",
+    "description": "Lunch break",
+    "created_at": "2025-07-13T11:30:00"
+  },
+  {
+    "id": 20,
+    "title": "Project Status Meeting",
+    "start_datetime": "2025-07-17T14:00:00",
+    "end_datetime": "2025-07-17T15:00:00",
+    "description": "Update on project timeline and blockers",
+    "created_at": "2025-07-13T11:35:00"
+  },
+  {
+    "id": 21,
+    "title": "Weekly Project Review",
+    "start_datetime": "2025-07-17T16:00:00",
+    "end_datetime": "2025-07-17T17:00:00",
+    "description": "End of week project status review and planning for next week",
+    "created_at": "2025-07-13T11:40:00"
+  },
+  {
+    "id": 22,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-18T08:30:00",
+    "end_datetime": "2025-07-18T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T11:45:00"
+  },
+  {
+    "id": 23,
+    "title": "Executive Update",
+    "start_datetime": "2025-07-18T10:00:00",
+    "end_datetime": "2025-07-18T11:00:00",
+    "description": "Present project status to executive team",
+    "created_at": "2025-07-13T11:50:00"
+  },
+  {
+    "id": 24,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-18T12:00:00",
+    "end_datetime": "2025-07-18T13:00:00",
+    "description": "Working lunch with stakeholders",
+    "created_at": "2025-07-13T11:55:00"
+  },
+  {
+    "id": 25,
+    "title": "Sprint Retrospective",
+    "start_datetime": "2025-07-18T14:00:00",
+    "end_datetime": "2025-07-18T15:30:00",
+    "description": "Review completed sprint",
+    "created_at": "2025-07-13T12:00:00"
+  },
+  {
+    "id": 26,
+    "title": "Team Building Activity",
+    "start_datetime": "2025-07-18T16:00:00",
+    "end_datetime": "2025-07-18T17:00:00",
+    "description": "End of week team building activity",
+    "created_at": "2025-07-13T12:05:00"
+  },
+  {
+    "id": 27,
+    "title": "Weekly Team Standup",
+    "start_datetime": "2025-07-21T09:00:00",
+    "end_datetime": "2025-07-21T10:00:00",
+    "description": "Regular weekly team status update and planning",
+    "created_at": "2025-07-13T12:10:00"
+  },
+  {
+    "id": 28,
+    "title": "Project Status Meeting",
+    "start_datetime": "2025-07-21T10:30:00",
+    "end_datetime": "2025-07-21T11:30:00",
+    "description": "Review project milestones and deliverables",
+    "created_at": "2025-07-13T12:15:00"
+  },
+  {
+    "id": 29,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-21T12:00:00",
+    "end_datetime": "2025-07-21T13:00:00",
+    "description": "Lunch break",
+    "created_at": "2025-07-13T12:20:00"
+  },
+  {
+    "id": 30,
+    "title": "Client Call",
+    "start_datetime": "2025-07-21T14:00:00",
+    "end_datetime": "2025-07-21T15:00:00",
+    "description": "Review deliverables with client",
+    "created_at": "2025-07-13T12:25:00"
+  },
+  {
+    "id": 31,
+    "title": "1:1 with Team Member",
+    "start_datetime": "2025-07-21T15:30:00",
+    "end_datetime": "2025-07-21T16:00:00",
+    "description": "Career development discussion",
+    "created_at": "2025-07-13T12:30:00"
+  },
+  {
+    "id": 32,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-22T08:30:00",
+    "end_datetime": "2025-07-22T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T12:35:00"
+  },
+  {
+    "id": 33,
+    "title": "Sprint Planning",
+    "start_datetime": "2025-07-22T09:30:00",
+    "end_datetime": "2025-07-22T11:30:00",
+    "description": "Define sprint goals and acceptance criteria",
+    "created_at": "2025-07-13T12:40:00"
+  },
+  {
+    "id": 34,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-22T12:00:00",
+    "end_datetime": "2025-07-22T13:00:00",
+    "description": "Team lunch",
+    "created_at": "2025-07-13T12:45:00"
+  },
+  {
+    "id": 35,
+    "title": "Budget Review",
+    "start_datetime": "2025-07-22T14:00:00",
+    "end_datetime": "2025-07-22T15:00:00",
+    "description": "Forecast remaining budget needs",
+    "created_at": "2025-07-13T12:50:00"
+  },
+  {
+    "id": 36,
+    "title": "Project Documentation",
+    "start_datetime": "2025-07-22T15:30:00",
+    "end_datetime": "2025-07-22T17:00:00",
+    "description": "Document project decisions and rationale",
+    "created_at": "2025-07-13T12:55:00"
+  },
+  {
+    "id": 37,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-23T08:30:00",
+    "end_datetime": "2025-07-23T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T13:00:00"
+  },
+  {
+    "id": 38,
+    "title": "Vendor Meeting",
+    "start_datetime": "2025-07-23T10:00:00",
+    "end_datetime": "2025-07-23T11:00:00",
+    "description": "Discuss vendor performance and issues",
+    "created_at": "2025-07-13T13:05:00"
+  },
+  {
+    "id": 39,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-23T12:00:00",
+    "end_datetime": "2025-07-23T13:00:00",
+    "description": "Lunch break",
+    "created_at": "2025-07-13T13:10:00"
+  },
+  {
+    "id": 40,
+    "title": "Stakeholder Review",
+    "start_datetime": "2025-07-23T14:00:00",
+    "end_datetime": "2025-07-23T15:30:00",
+    "description": "Get stakeholder feedback and approval",
+    "created_at": "2025-07-13T13:15:00"
+  },
+  {
+    "id": 41,
+    "title": "Resource Planning",
+    "start_datetime": "2025-07-23T16:00:00",
+    "end_datetime": "2025-07-23T17:00:00",
+    "description": "Plan for upcoming resource needs",
+    "created_at": "2025-07-13T13:20:00"
+  },
+  {
+    "id": 42,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-24T08:30:00",
+    "end_datetime": "2025-07-24T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T13:25:00"
+  },
+  {
+    "id": 43,
+    "title": "Client Call",
+    "start_datetime": "2025-07-24T09:30:00",
+    "end_datetime": "2025-07-24T10:30:00",
+    "description": "Address client concerns and questions",
+    "created_at": "2025-07-13T13:30:00"
+  },
+  {
+    "id": 44,
+    "title": "1:1 with Team Member",
+    "start_datetime": "2025-07-24T11:00:00",
+    "end_datetime": "2025-07-24T11:30:00",
+    "description": "Check-in on personal well-being and workload",
+    "created_at": "2025-07-13T13:35:00"
+  },
+  {
+    "id": 45,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-24T12:00:00",
+    "end_datetime": "2025-07-24T13:00:00",
+    "description": "Lunch break",
+    "created_at": "2025-07-13T13:40:00"
+  },
+  {
+    "id": 46,
+    "title": "Project Status Meeting",
+    "start_datetime": "2025-07-24T14:00:00",
+    "end_datetime": "2025-07-24T15:00:00",
+    "description": "Discuss project risks and mitigation strategies",
+    "created_at": "2025-07-13T13:45:00"
+  },
+  {
+    "id": 47,
+    "title": "Weekly Project Review",
+    "start_datetime": "2025-07-24T16:00:00",
+    "end_datetime": "2025-07-24T17:00:00",
+    "description": "End of week project status review and planning for next week",
+    "created_at": "2025-07-13T13:50:00"
+  },
+  {
+    "id": 48,
+    "title": "Team Standup",
+    "start_datetime": "2025-07-25T08:30:00",
+    "end_datetime": "2025-07-25T09:00:00",
+    "description": "Daily team sync to discuss progress and blockers",
+    "created_at": "2025-07-13T13:55:00"
+  },
+  {
+    "id": 49,
+    "title": "Executive Update",
+    "start_datetime": "2025-07-25T10:00:00",
+    "end_datetime": "2025-07-25T11:00:00",
+    "description": "Discuss strategic alignment and business impact",
+    "created_at": "2025-07-13T14:00:00"
+  },
+  {
+    "id": 50,
+    "title": "Lunch Break",
+    "start_datetime": "2025-07-25T12:00:00",
+    "end_datetime": "2025-07-25T13:00:00",
+    "description": "Working lunch with stakeholders",
+    "created_at": "2025-07-13T14:05:00"
+  },
+  {
+    "id": 51,
+    "title": "Sprint Retrospective",
+    "start_datetime": "2025-07-25T14:00:00",
+    "end_datetime": "2025-07-25T15:30:00",
+    "description": "Identify action items for process improvement",
+    "created_at": "2025-07-13T14:10:00"
+  },
+  {
+    "id": 52,
+    "title": "Team Building Activity",
+    "start_datetime": "2025-07-25T16:00:00",
+    "end_datetime": "2025-07-25T17:00:00",
+    "description": "End of week team building activity",
+    "created_at": "2025-07-13T14:15:00"
+  },
+  {
+    "id": 53,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2025-07-15T12:00:00",
+    "end_datetime": "2025-07-15T14:00:00",
+    "description": "Team lunch outdoors at a nearby restaurant",
+    "created_at": "2025-06-24T22:03:58.414706"
+  },
+  {
+    "id": 54,
+    "title": "Lunch Meeting",
+    "start_datetime": "2023-07-15T12:00:00",
+    "end_datetime": "2023-07-15T13:00:00",
+    "description": "Lunch meeting (scheduled due to good weather forecast - no rain)",
+    "created_at": "2025-06-25T01:17:57.272669"
+  },
+  {
+    "id": 55,
+    "title": "Team Lunch Meeting",
+    "start_datetime": "2025-06-26T12:00:00",
+    "end_datetime": "2025-06-26T13:00:00",
+    "description": "Team lunch meeting - weather forecast is sunny",
+    "created_at": "2025-06-25T01:19:50.978014"
+  },
+  {
+    "id": 56,
+    "title": "Team Lunch Meeting (Weather Permitting)",
+    "start_datetime": "2025-06-27T12:00:00",
+    "end_datetime": "2025-06-27T13:00:00",
+    "description": "Team lunch meeting (weather permitting - will confirm closer to date)",
+    "created_at": "2025-06-25T01:21:34.055791"
+  },
+  {
+    "id": 57,
+    "title": "Team Lunch Meeting (Weather Permitting)",
+    "start_datetime": "2025-06-27T12:00:00",
+    "end_datetime": "2025-06-27T13:00:00",
+    "description": "Team lunch meeting (weather permitting - will confirm closer to date)",
+    "created_at": "2025-06-25T01:26:20.294073"
+  },
+  {
+    "id": 58,
+    "title": "Team Lunch Meeting",
+    "start_datetime": "2024-07-05T12:00:00",
+    "end_datetime": "2024-07-05T13:00:00",
+    "description": "",
+    "created_at": "2025-06-25T13:21:33.731611"
+  },
+  {
+    "id": 59,
+    "title": "Team Meeting",
+    "start_datetime": "2024-06-26T14:00:00",
+    "end_datetime": "2024-06-26T15:00:00",
+    "description": "",
+    "created_at": "2025-06-25T13:24:00.884769"
+  },
+  {
+    "id": 60,
+    "title": "Lunch Meeting",
+    "start_datetime": "2024-06-27T12:00:00",
+    "end_datetime": "2024-06-27T13:00:00",
+    "description": "",
+    "created_at": "2025-06-25T13:26:29.861281"
+  },
+  {
+    "id": 61,
+    "title": "Lunch Meeting",
+    "start_datetime": "2025-06-26T12:00:00",
+    "end_datetime": "2025-06-26T13:00:00",
+    "description": "",
+    "created_at": "2025-06-25T13:27:51.311856"
+  },
+  {
+    "id": 62,
+    "title": "Lunch Meeting",
+    "start_datetime": "2025-06-27T11:00:00",
+    "end_datetime": "2025-06-27T12:00:00",
+    "description": "Scheduled lunch meeting. Weather forecast: Sunny, high near 72\u00b0F.",
+    "created_at": "2025-06-26T13:46:37.184712"
+  },
+  {
+    "id": 57,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2025-09-11T12:00:00",
+    "end_datetime": "2025-09-11T14:00:00",
+    "description": "Team lunch outdoors - weather is partly sunny with high of 70\u00b0F",
+    "created_at": "2025-09-10T21:00:06.482412"
+  },
+  {
+    "id": 58,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2025-09-11T12:00:00",
+    "end_datetime": "2025-09-11T14:00:00",
+    "description": "Team lunch outdoors. Weather forecast: Partly sunny, around 70\u00b0F.",
+    "created_at": "2025-09-10T21:10:13.155711"
+  },
+  {
+    "id": 59,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2025-09-11T12:00:00",
+    "end_datetime": "2025-09-11T14:00:00",
+    "description": "Team lunch outdoors - weather is partly sunny with high of 70\u00b0F",
+    "created_at": "2025-09-10T21:33:01.099137"
+  },
+  {
+    "id": 60,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2023-10-02T12:00:00",
+    "end_datetime": "2023-10-02T14:00:00",
+    "description": "",
+    "created_at": "2025-09-10T21:35:52.376811"
+  },
+  {
+    "id": 61,
+    "title": "Outdoor Team Lunch",
+    "start_datetime": "2025-10-24T12:00:00",
+    "end_datetime": "2025-10-24T14:00:00",
+    "description": "Team lunch outdoors - weather forecast is mostly sunny with temperatures around 68\u00b0F",
+    "created_at": "2025-10-23T09:09:31.162416"
+  },
+  {
+    "id": 62,
+    "title": "Team Meeting",
+    "start_datetime": "2025-10-24T14:00:00",
+    "end_datetime": "2025-10-24T15:00:00",
+    "description": "",
+    "created_at": "2025-10-23T09:36:16.202068"
+  },
+  {
+    "id": 63,
+    "title": "Meeting",
+    "start_datetime": "2025-10-23T16:00:00",
+    "end_datetime": "2025-10-23T17:00:00",
+    "description": "",
+    "created_at": "2025-10-23T09:40:52.576565"
+  }
+]
